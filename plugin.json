@@ -1,0 +1,31 @@
+{
+  "name": "azure-networking",
+  "description": "Azure Networking skills for Copilot agents. Covers virtual networks, load balancing, hybrid connectivity, network security, DNS, and monitoring across 20+ Azure networking services.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com"
+  },
+  "homepage": "https://github.com/microsoft/azure-networking-skills",
+  "repository": "https://github.com/microsoft/azure-networking-skills",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "networking",
+    "virtual-network",
+    "load-balancer",
+    "firewall",
+    "vpn",
+    "expressroute",
+    "dns",
+    "private-link",
+    "front-door",
+    "application-gateway",
+    "bastion",
+    "ddos",
+    "waf"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./copilot-hooks.json"
+}
